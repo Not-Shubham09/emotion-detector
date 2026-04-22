@@ -1,0 +1,7 @@
+flask
+flask-cors
+fer
+opencv-python
+numpy
+pymongo
+python-dotenv
